@@ -177,7 +177,3 @@ docker run -p 5000:5000 class-8-create-jenkins-pipeline
 
 ---
 
-## Acknowledgements
-
-Thanks to **Plus W**, **Pak-Japan Centre** and my instructors for the Class 8 session.
-The IT & Japanese language course is supported by **AOTS** and **OEC**.
