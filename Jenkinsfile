@@ -19,8 +19,8 @@ pipeline {
     }
 
     environment {
-        APP_NAME = 'flask-ci-project'
-        IMAGE    = 'your-dockerhub-username/flask-ci-project'   // <-- change this
+        APP_NAME = 'Class-8-Create-Jenkins-Pipeline'
+        IMAGE    = 'your-dockerhub-username/class-8-create-jenkins-pipeline'   // <-- change this
         TAG      = "${BUILD_NUMBER}"
     }
 
